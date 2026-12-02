@@ -1,6 +1,6 @@
 def get_grade(score):
     if score > 100 or score < 0:
-        return "Invalid score (must be between 0 and 100)"
+        return "Invalid score"
     elif score >= 90:
         return "A"
     elif score >= 80:
